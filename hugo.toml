@@ -1,0 +1,4 @@
+baseURL = 'https://shakertroop15.org/'
+languageCode = 'en-us'
+title = 'Shaker Troop 15'
+theme = 'ananke'
